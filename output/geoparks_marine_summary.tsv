@@ -1,73 +1,73 @@
-area_name	species
-Armorique	2170
-Arran	1613
-Azores	3402
-Basque Coast	580
-Beigua	432
-Belitong	171
-Bohol Island	5477
-Burren and Cliffs of Moher	1202
-Cabo Ortegal	709
-Cabo de Gata-NÃ­jar	786
-Cilento, Vallo di Diano e Alburni	528
-Ciletuh - Palabuhanratu	389
-Cliffs of Fundy	529
-Copper Coast	714
-Costa Quebrada	887
-Discovery	238
-El Hierro	691
-English Riviera	1324
-Gea Norvegica	1900
-GeoMÃ´n	2831
-Gunung Sewu	469
-Gyeongbuk Donghaean	2421
-Hakusan Tedorigawa	204
-Hong Kong	2193
-Ijen	963
-Itoigawa	42
-Izu Peninsula	2835
-Jeju Island	3349
-Jeonbuk West Coast	1364
-Katla	303
-Kefalonia-Ithaca	700
-Kinabalu	135
-Langkawi	328
-Lanzarote and Chinijo Islands	1506
-Lavreotiki	394
-Leiqiong	331
-Lesvos Island	1230
-Madonie	305
-Magma	1386
-Maros Pangkep	907
-Mourne Gullion Strangford	2703
-Mt. Apoi	93
-Muroto	361
-Ningde	40
-North West Highlands	1925
-Odsherred	739
-Oeste	1503
-Oki Islands	265
-PercÃ©	449
-Psiloritis	739
-Qeshm Island	361
-Raja Ampat	3321
-Reykjanes	372
-Rinjani-Lombok	1195
-San'in Kaigan	372
-Satun	762
-Schelde Delta	4377
-Shetland	2130
-Sitia	503
-Southern Canyons Pathways	348
-Stonehammer	786
-Sunnhordland	2522
-The Fjord Coast	1701
-The South Fyn Archipelago	1109
-Toya - Usu	98
-Trollfjell	1902
-Tuscan Mining Park	176
-Unzen Volcanic Area	395
-Vestjylland	987
-Vis Archipelago	1318
-Waitaki Whitestone	1016
-Yandangshan	10
+area_id	area_name	species
+ASCN10	Hong Kong	2193
+ASCN15	Leiqiong	331
+ASCN20	Ningde	40
+ASCN33	Yandangshan	10
+ASID02	Ciletuh - Palabuhanratu	389
+ASID03	Gunung Sewu	469
+ASID04	Rinjani-Lombok	1195
+ASID06	Belitong	171
+ASID07	Ijen	963
+ASID08	Maros Pangkep	907
+ASID10	Raja Ampat	3321
+ASIR01	Qeshm Island	361
+ASJP02	Itoigawa	42
+ASJP03	Izu Peninsula	2835
+ASJP04	Mt. Apoi	93
+ASJP05	Muroto	361
+ASJP06	Oki Islands	265
+ASJP07	San'in Kaigan	372
+ASJP08	Toya - Usu	98
+ASJP09	Unzen Volcanic Area	395
+ASJP10	Hakusan Tedorigawa	204
+ASKR03	Jeju Island	3349
+ASKR05	Jeonbuk West Coast	1364
+ASKR07	Gyeongbuk Donghaean	2421
+ASMY01	Langkawi	328
+ASMY02	Kinabalu	135
+ASPH01	Bohol Island	5477
+ASTH01	Satun	762
+EUA501	Schelde Delta	4377
+EUDK01	Odsherred	739
+EUDK02	Vestjylland	987
+EUDK03	The South Fyn Archipelago	1109
+EUES01	Basque Coast	580
+EUES02	Cabo de Gata-NÃ­jar	786
+EUES05	El Hierro	691
+EUES07	Lanzarote and Chinijo Islands	1506
+EUES16	Cabo Ortegal	709
+EUES18	Costa Quebrada	887
+EUFR08	Armorique	2170
+EUGB02	English Riviera	1324
+EUGB04	GeoMÃ´n	2831
+EUGB06	North West Highlands	1925
+EUGB07	Shetland	2130
+EUGB08	Mourne Gullion Strangford	2703
+EUGB09	Arran	1613
+EUGR02	Lesvos Island	1230
+EUGR03	Psiloritis	739
+EUGR04	Sitia	503
+EUGR07	Kefalonia-Ithaca	700
+EUGR08	Lavreotiki	394
+EUHR02	Vis Archipelago	1318
+EUIE01	Burren and Cliffs of Moher	1202
+EUIE02	Copper Coast	714
+EUIS01	Katla	303
+EUIS02	Reykjanes	372
+EUIT03	Beigua	432
+EUIT04	Cilento, Vallo di Diano e Alburni	528
+EUIT05	Madonie	305
+EUIT10	Tuscan Mining Park	176
+EUNO01	Gea Norvegica	1900
+EUNO02	Magma	1386
+EUNO03	Trollfjell	1902
+EUNO04	Sunnhordland	2522
+EUNO05	The Fjord Coast	1701
+EUPT01	Azores	3402
+EUPT06	Oeste	1503
+LABR02	Southern Canyons Pathways	348
+NACA01	Cliffs of Fundy	529
+NACA02	Discovery	238
+NACA03	PercÃ©	449
+NACA04	Stonehammer	786
+OCNZ01	Waitaki Whitestone	1016
